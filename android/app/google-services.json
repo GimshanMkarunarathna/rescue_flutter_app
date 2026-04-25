@@ -1,0 +1,105 @@
+{
+  "project_info": {
+    "project_number": "719179162393",
+    "project_id": "rescue-app-790ba",
+    "storage_bucket": "rescue-app-790ba.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:719179162393:android:60965ce57a1e1e83d15b88",
+        "android_client_info": {
+          "package_name": "com.example.flutter_application_1"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDgJJnUioNdCndq3ohHYejzjLJBFiglQ_I"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:719179162393:android:098c5bec7979518ad15b88",
+        "android_client_info": {
+          "package_name": "com.example.rescue"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDgJJnUioNdCndq3ohHYejzjLJBFiglQ_I"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:719179162393:android:c93da2bf3c4aa716d15b88",
+        "android_client_info": {
+          "package_name": "com.example.rescue_app"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDgJJnUioNdCndq3ohHYejzjLJBFiglQ_I"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:719179162393:android:4fc3e2f3eea6563cd15b88",
+        "android_client_info": {
+          "package_name": "com.example.rescue_flutter_app"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDgJJnUioNdCndq3ohHYejzjLJBFiglQ_I"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:719179162393:android:b5ac426d4faa5ca4d15b88",
+        "android_client_info": {
+          "package_name": "com.gimshan.rescue"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDgJJnUioNdCndq3ohHYejzjLJBFiglQ_I"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
