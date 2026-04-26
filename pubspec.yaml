@@ -1,5 +1,5 @@
 name: rescue_app
-description: Rescue Emergency App
+description: Rescue Emergency App - Your Safety One Tap Away
 version: 1.0.0+1
 
 environment:
@@ -8,31 +8,54 @@ environment:
 dependencies:
   flutter:
     sdk: flutter
+    
   # Firebase
-  firebase_core: ^4.7.0
-  firebase_auth: ^6.4.0
-  cloud_firestore: ^6.3.0
-  firebase_storage: ^13.3.0
-  firebase_analytics: ^12.3.0
-  # Navigation & State
-  go_router: ^17.2.2
+  firebase_core: ^3.0.0
+  firebase_auth: ^5.0.0
+  cloud_firestore: ^5.0.0
+  firebase_storage: ^12.0.0 # Image upload වලට අවශ්‍යයි
+  firebase_analytics: ^11.0.0
+
+  # Navigation & State Management
+  go_router: ^14.0.0
   provider: ^6.1.2
-  # UI
+
+  # UI Components & Animations
   flutter_animate: ^4.5.0
-  pinput: ^6.0.2
-  google_fonts: ^8.0.2
+  pinput: ^5.0.0
+  google_fonts: ^6.2.1
   country_picker: ^2.0.26
-  # Utils
+  dotted_border: ^2.1.0 # Community post upload box එකේ dashed border එකට
+  
+  # Image Handling
+  image_picker: ^1.1.2 # Gallery එකෙන් පින්තූර තෝරන්න
+
+  # Utils & Storage
   shared_preferences: ^2.2.3
   uuid: ^4.3.3
-  intl: ^0.20.2
+  intl: ^0.19.0
+  
+  # Location & Maps
+  google_maps_flutter: ^2.7.0
+  geolocator: ^12.0.0
+  geocoding: ^4.0.0
 
 dev_dependencies:
   flutter_test:
     sdk: flutter
-  flutter_lints: ^6.0.0
+  flutter_lints: ^4.0.0
 
 flutter:
   uses-material-design: true
+
+  # Assets section එක මේ විදියට update කරන්න
   assets:
+    - assets/
     - assets/images/
+    # - assets/icons/ # icon folder එකක් තියෙනවා නම් මේකත් enable කරන්න
+
+  # Fonts (Google Fonts use කරන නිසා මේක අවශ්‍ය නැහැ, හැබැයි custom fonts තියෙනවා නම් මෙතන දාන්න)
+  # fonts:
+  #   - family: Inter
+  #     fonts:
+  #       - asset: assets/fonts/Inter-Regular.ttf
