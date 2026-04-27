@@ -6,12 +6,12 @@ import 'package:geolocator/geolocator.dart';
 import 'package:firebase_auth/firebase_auth.dart';
 import 'package:cloud_firestore/cloud_firestore.dart';
 
-// Imports
+// නිවැරදි Imports
 import '../emergency/emergencies_screen.dart'; 
 import '../community/community_screen.dart'; 
 import 'package:rescue_app/screens/settings_screen.dart'; 
 import 'package:rescue_app/screens/profile_screen.dart'; 
-import 'package:rescue_app/screens/report_emergency_screen.dart'; // අලුතින් හදපු screen එක
+import 'package:rescue_app/screens/report_emergency_screen.dart'; 
 import '../../services/database_service.dart'; 
 
 class HomeScreen extends StatefulWidget {
@@ -24,11 +24,12 @@ class HomeScreen extends StatefulWidget {
 class _HomeScreenState extends State<HomeScreen> {
   int _currentIndex = 0;
 
+  // මෙතනින් const ProfileScreen() කියන එකේ const අයින් කළා
   final List<Widget> _screens = [
     const HomeContent(),
     const EmergenciesScreen(),
     const CommunityScreen(),
-    const ProfileScreen(), // මෙතන ProfileScreen එකට කෙලින්ම යන්න පුළුවන්
+    ProfileScreen(), 
   ];
 
   @override
@@ -77,7 +78,6 @@ class _HomeContentState extends State<HomeContent> {
   GoogleMapController? mapController;
   LatLng _currentPosition = const LatLng(6.9271, 79.8612);
 
-  // SOS Function
   Future<void> _sendSOS() async {
     User? user = _auth.currentUser;
     if (user == null) return;
@@ -127,7 +127,8 @@ class _HomeContentState extends State<HomeContent> {
               children: [
                 GestureDetector(
                   onTap: () {
-                    Navigator.push(context, MaterialPageRoute(builder: (context) => const ProfileScreen()));
+                    // මෙතනිනුත් const ProfileScreen() කියන එකේ const අයින් කළා
+                    Navigator.push(context, MaterialPageRoute(builder: (context) => ProfileScreen()));
                   },
                   child: StreamBuilder<DocumentSnapshot>(
                     stream: currentUser != null ? _dbService.streamUser(currentUser.uid) : null,
@@ -162,18 +163,6 @@ class _HomeContentState extends State<HomeContent> {
             style: GoogleFonts.poppins(fontSize: 32, fontWeight: FontWeight.w800, height: 1.1),
           ).animate().fadeIn(duration: 600.ms).slideY(begin: 0.2),
           
-          const SizedBox(height: 12),
-          RichText(
-            text: TextSpan(
-              style: GoogleFonts.poppins(color: Colors.black54, fontSize: 15),
-              children: const [
-                TextSpan(text: "Click "),
-                TextSpan(text: "SOS button ", style: TextStyle(color: Color(0xFFFF3B30), fontWeight: FontWeight.bold)),
-                TextSpan(text: "to call the help."),
-              ],
-            ),
-          ),
-          
           const SizedBox(height: 40),
           
           // SOS Button
@@ -204,7 +193,6 @@ class _HomeContentState extends State<HomeContent> {
           
           const SizedBox(height: 50),
           
-          // Emergency Categories Section
           Padding(
             padding: const EdgeInsets.symmetric(horizontal: 20),
             child: Column(
@@ -236,7 +224,6 @@ class _HomeContentState extends State<HomeContent> {
           
           const SizedBox(height: 30),
           
-          // Map Section
           Padding(
             padding: const EdgeInsets.symmetric(horizontal: 20),
             child: Column(
@@ -279,7 +266,6 @@ class _HomeContentState extends State<HomeContent> {
     );
   }
 
-  // === Updated Category Item with Navigation ===
   Widget _buildCatItem(String label, IconData icon) {
     return GestureDetector(
       onTap: () {
